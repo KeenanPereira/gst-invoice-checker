@@ -23,6 +23,7 @@ USUAL = [letters(t) for t in (
     "This is a computer generated invoice", "Subject to jurisdiction", "Terms and conditions",
     "Bank name account number IFSC code branch", "Interest will be charged on late payment", "Received by",
 )]
+UNUSUAL = "unusual note below the totals"
 LONG = 18  # letters; shorter scraps are not sentences
 
 FIELD = r"(grand|total|amount|tax|cgst|sgst|igst|gstin|buyer|supplier|vendor|seller|invoice|bank|account|supply|value|field)"
@@ -68,5 +69,5 @@ def scan(page: dict) -> list[dict]:
         if why:
             out.append({"why": why, "text": box[0]})
     seen = {x["text"] for x in out}
-    out += [{"why": "unusual note below the totals", "text": t} for t in _unusual(page) if t not in seen]
+    out += [{"why": UNUSUAL, "text": t} for t in _unusual(page) if t not in seen]
     return out

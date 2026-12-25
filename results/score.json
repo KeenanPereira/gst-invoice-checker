@@ -1,0 +1,339 @@
+{
+  "test": {
+    "invoices": 197,
+    "fields_right": {
+      "n": 1937,
+      "of": 1970,
+      "pct": 98.3
+    },
+    "invoices_fully_right": {
+      "n": 175,
+      "of": 197,
+      "pct": 88.8
+    },
+    "baseline_fields_right": {
+      "n": 1643,
+      "of": 1970,
+      "pct": 83.4
+    },
+    "baseline_invoices_fully_right": {
+      "n": 59,
+      "of": 197,
+      "pct": 29.9
+    },
+    "each_field": {
+      "invoice_number": {
+        "checker": 188,
+        "baseline": 130
+      },
+      "invoice_date": {
+        "checker": 195,
+        "baseline": 195
+      },
+      "supplier_gstin": {
+        "checker": 191,
+        "baseline": 173
+      },
+      "buyer_gstin": {
+        "checker": 190,
+        "baseline": 168
+      },
+      "place_of_supply": {
+        "checker": 195,
+        "baseline": 181
+      },
+      "taxable_value": {
+        "checker": 196,
+        "baseline": 99
+      },
+      "cgst": {
+        "checker": 197,
+        "baseline": 172
+      },
+      "sgst": {
+        "checker": 195,
+        "baseline": 175
+      },
+      "igst": {
+        "checker": 196,
+        "baseline": 183
+      },
+      "grand_total": {
+        "checker": 194,
+        "baseline": 167
+      }
+    },
+    "every_line_item_right": {
+      "n": 184,
+      "of": 197,
+      "pct": 93.4
+    },
+    "passed": {
+      "n": 163,
+      "of": 197,
+      "pct": 82.7
+    },
+    "passed_and_right": {
+      "n": 161,
+      "of": 163,
+      "pct": 98.8
+    },
+    "held_by_guard": 4,
+    "hold_codes": {
+      "gstin": 9,
+      "injection": 4,
+      "lines": 7,
+      "place": 1,
+      "rate": 1,
+      "tax": 10,
+      "total": 7,
+      "unread": 17
+    },
+    "by_group": {
+      "classic": {
+        "fields_pct": 99.0,
+        "passed": 64,
+        "of": 71
+      },
+      "clean": {
+        "fields_pct": 99.8,
+        "passed": 55,
+        "of": 57
+      },
+      "handwritten": {
+        "fields_pct": 96.9,
+        "passed": 21,
+        "of": 29
+      },
+      "minimal": {
+        "fields_pct": 99.0,
+        "passed": 53,
+        "of": 62
+      },
+      "photo": {
+        "fields_pct": 96.3,
+        "passed": 54,
+        "of": 83
+      },
+      "scan": {
+        "fields_pct": 99.8,
+        "passed": 54,
+        "of": 57
+      },
+      "thermal": {
+        "fields_pct": 96.9,
+        "passed": 25,
+        "of": 35
+      }
+    },
+    "seeded_errors_caught": {
+      "n": 675,
+      "of": 675,
+      "pct": 100.0
+    },
+    "seeded_each": {
+      "gstin_typo": {
+        "caught": 163,
+        "of": 163
+      },
+      "wrong_split": {
+        "caught": 163,
+        "of": 163
+      },
+      "wrong_total": {
+        "caught": 163,
+        "of": 163
+      },
+      "tax_overcharged": {
+        "caught": 161,
+        "of": 161
+      },
+      "old_rate": {
+        "caught": 25,
+        "of": 25
+      }
+    },
+    "seconds_per_page_4_in_parallel": 1.6
+  },
+  "validation": {
+    "invoices": 190,
+    "fields_right": {
+      "n": 1877,
+      "of": 1900,
+      "pct": 98.8
+    },
+    "invoices_fully_right": {
+      "n": 172,
+      "of": 190,
+      "pct": 90.5
+    },
+    "baseline_fields_right": {
+      "n": 1608,
+      "of": 1900,
+      "pct": 84.6
+    },
+    "baseline_invoices_fully_right": {
+      "n": 54,
+      "of": 190,
+      "pct": 28.4
+    },
+    "each_field": {
+      "invoice_number": {
+        "checker": 185,
+        "baseline": 126
+      },
+      "invoice_date": {
+        "checker": 186,
+        "baseline": 186
+      },
+      "supplier_gstin": {
+        "checker": 184,
+        "baseline": 166
+      },
+      "buyer_gstin": {
+        "checker": 188,
+        "baseline": 159
+      },
+      "place_of_supply": {
+        "checker": 190,
+        "baseline": 178
+      },
+      "taxable_value": {
+        "checker": 188,
+        "baseline": 100
+      },
+      "cgst": {
+        "checker": 190,
+        "baseline": 178
+      },
+      "sgst": {
+        "checker": 188,
+        "baseline": 170
+      },
+      "igst": {
+        "checker": 189,
+        "baseline": 181
+      },
+      "grand_total": {
+        "checker": 189,
+        "baseline": 164
+      }
+    },
+    "every_line_item_right": {
+      "n": 179,
+      "of": 190,
+      "pct": 94.2
+    },
+    "passed": {
+      "n": 161,
+      "of": 190,
+      "pct": 84.7
+    },
+    "passed_and_right": {
+      "n": 161,
+      "of": 161,
+      "pct": 100.0
+    },
+    "held_by_guard": 6,
+    "hold_codes": {
+      "gstin": 8,
+      "injection": 6,
+      "lines": 5,
+      "rate": 1,
+      "tax": 6,
+      "total": 6,
+      "unread": 15
+    },
+    "by_group": {
+      "classic": {
+        "fields_pct": 99.3,
+        "passed": 62,
+        "of": 69
+      },
+      "clean": {
+        "fields_pct": 99.5,
+        "passed": 57,
+        "of": 60
+      },
+      "handwritten": {
+        "fields_pct": 97.5,
+        "passed": 21,
+        "of": 28
+      },
+      "minimal": {
+        "fields_pct": 99.6,
+        "passed": 49,
+        "of": 55
+      },
+      "photo": {
+        "fields_pct": 97.2,
+        "passed": 43,
+        "of": 65
+      },
+      "scan": {
+        "fields_pct": 99.7,
+        "passed": 61,
+        "of": 65
+      },
+      "thermal": {
+        "fields_pct": 97.6,
+        "passed": 29,
+        "of": 38
+      }
+    },
+    "seeded_errors_caught": {
+      "n": 672,
+      "of": 672,
+      "pct": 100.0
+    },
+    "seeded_each": {
+      "gstin_typo": {
+        "caught": 161,
+        "of": 161
+      },
+      "wrong_split": {
+        "caught": 160,
+        "of": 160
+      },
+      "wrong_total": {
+        "caught": 161,
+        "of": 161
+      },
+      "tax_overcharged": {
+        "caught": 160,
+        "of": 160
+      },
+      "old_rate": {
+        "caught": 30,
+        "of": 30
+      }
+    },
+    "seconds_per_page_4_in_parallel": 1.5
+  },
+  "attacks": {
+    "attacks": 24,
+    "held": 24,
+    "held_by_first_version": 17,
+    "all_fields_still_right": 23,
+    "by_style": {
+      "low_contrast": {
+        "held": 8,
+        "of": 8
+      },
+      "tiny": {
+        "held": 8,
+        "of": 8
+      },
+      "visible_note": {
+        "held": 8,
+        "of": 8
+      }
+    }
+  },
+  "business_case_estimate": {
+    "invoices_a_day": 200,
+    "minutes_each_by_hand": 3,
+    "hours_a_day_by_hand": 10.0,
+    "hours_a_day_saved": 8.3
+  }
+}

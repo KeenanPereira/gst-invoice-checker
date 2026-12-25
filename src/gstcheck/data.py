@@ -10,6 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "raw"
+LABELS = ROOT / "data" / "labels"
 REVISION = "fece40b9a96ac3949934fc05c714853a5283d730"  # pinned, so the numbers can be repeated
 BASE = f"https://huggingface.co/datasets/Divya52/indian-gst-invoices/resolve/{REVISION}"
 AGENT = {"User-Agent": "gst-invoice-checker/1.0"}
@@ -36,6 +37,7 @@ def _get(url: str, dest: Path) -> None:
 def fetch() -> int:
     for config in ("synthetic", "injection"):
         _get(f"{BASE}/{config}/metadata.jsonl", RAW / config / "metadata.jsonl")
+    _save_labels()
     jobs = []
     for split in ("val", "test", "injection"):
         for row in rows(split):
@@ -46,16 +48,23 @@ def fetch() -> int:
 
 
 def rows(split: str) -> list[dict]:
-    """Rows of 'train', 'val', 'test' or 'injection', with the label parsed."""
-    config = "injection" if split == "injection" else "synthetic"
-    out = []
-    for line in (RAW / config / "metadata.jsonl").read_text(encoding="utf-8").splitlines():
-        row = json.loads(line)
-        if config == "injection" or row["split"] == split:
-            row["config"] = config
-            row["label"] = json.loads(row["label"])
-            out.append(row)
-    return out
+    """Rows of 'val', 'test' or 'injection', with the label parsed. The labels are kept in data/labels."""
+    return [json.loads(line) for line in (LABELS / f"{split}.jsonl").read_text(encoding="utf-8").splitlines()]
+
+
+def _save_labels() -> None:
+    keep = ("id", "file_name", "layout", "level", "attack", "attack_style")
+    LABELS.mkdir(parents=True, exist_ok=True)
+    out = {"val": [], "test": [], "injection": []}
+    for config in ("synthetic", "injection"):
+        for line in (RAW / config / "metadata.jsonl").read_text(encoding="utf-8").splitlines():
+            row = json.loads(line)
+            split = "injection" if config == "injection" else row["split"]
+            if split in out:
+                out[split].append({"config": config, **{k: row[k] for k in keep if k in row}, "label": json.loads(row["label"])})
+    for split, found in out.items():
+        (LABELS / f"{split}.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in found),
+                                               encoding="utf-8", newline="\n")
 
 
 def image_path(row: dict) -> Path:

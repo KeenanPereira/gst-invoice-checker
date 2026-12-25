@@ -1,0 +1,197 @@
+{"id": "syn_0_00000", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00008", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00013", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00024", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00034", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00040", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00059", "decision": "hold", "reasons": ["Could not read every line item"], "wrong_fields": ["invoice_number"]}
+{"id": "syn_0_00064", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00074", "decision": "hold", "reasons": ["Not sure of the invoice number, it looks like T1-4317"], "wrong_fields": ["invoice_number"]}
+{"id": "syn_0_00085", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00102", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00115", "decision": "hold", "reasons": ["Text for a person to look at (unusual note below the totals): goodssrlescredndlprrendt"], "wrong_fields": []}
+{"id": "syn_0_00126", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00127", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00131", "decision": "hold", "reasons": ["Could not read every line item"], "wrong_fields": []}
+{"id": "syn_0_00147", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00160", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00164", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00182", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00187", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00239", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00250", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00253", "decision": "hold", "reasons": ["Text for a person to look at (unusual note below the totals): DelarWdearehsvicthealprce oft", "Could not read every line item"], "wrong_fields": []}
+{"id": "syn_0_00286", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00301", "decision": "hold", "reasons": ["Could not read the place of supply", "The buyer GSTIN 33YSZCM7040ILZC fails its check character or format", "Taxable value and tax miss the grand total by 76595.88", "Line items do not add up to the taxable value", "Tax charged is 26720.92 but the line rates give 27600.34", "Line tax for HSN 0902 does not match its rate", "Line tax for HSN 8471 does not match its rate", "Line tax for HSN 998713 does not match its rate", "6% is not a GST rate in force on 2026-05-27", "19% is not a GST rate in force on 2026-05-27"], "wrong_fields": ["invoice_number", "buyer_gstin", "place_of_supply", "grand_total"]}
+{"id": "syn_0_00311", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00314", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00333", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00344", "decision": "hold", "reasons": ["Could not read the invoice number", "Could not read the invoice date", "Could not read the place of supply", "The supplier GSTIN 33TAECL6886I2ZK fails its check character or format", "Line items do not add up to the taxable value", "Tax charged is 815.70 but the line rates give 273.00"], "wrong_fields": ["invoice_number", "invoice_date", "supplier_gstin", "buyer_gstin", "place_of_supply"]}
+{"id": "syn_0_00351", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00383", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00391", "decision": "hold", "reasons": ["Could not read both CGST and SGST", "Taxable value and tax miss the grand total by 17963.79", "Could not read every line item"], "wrong_fields": ["sgst"]}
+{"id": "syn_0_00397", "decision": "hold", "reasons": ["The supplier GSTIN 19FVHCR7089T2Z0 fails its check character or format"], "wrong_fields": ["supplier_gstin"]}
+{"id": "syn_0_00401", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00407", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00414", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00423", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00431", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00444", "decision": "hold", "reasons": ["Line tax for HSN 9401 does not match its rate"], "wrong_fields": []}
+{"id": "syn_0_00454", "decision": "pass", "reasons": [], "wrong_fields": ["invoice_number"]}
+{"id": "syn_0_00465", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00492", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00524", "decision": "hold", "reasons": ["Taxable value and tax miss the grand total by -169999.63"], "wrong_fields": ["grand_total"]}
+{"id": "syn_0_00527", "decision": "hold", "reasons": ["The supplier GSTIN 29TETCZ4458YIZ1 fails its check character or format"], "wrong_fields": ["supplier_gstin"]}
+{"id": "syn_0_00533", "decision": "hold", "reasons": ["Not sure of the invoice number, it looks like TI-565"], "wrong_fields": []}
+{"id": "syn_0_00537", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00540", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00544", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00560", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00562", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00581", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00586", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00597", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00614", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00617", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00630", "decision": "hold", "reasons": ["Could not read every line item"], "wrong_fields": []}
+{"id": "syn_0_00642", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00680", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00681", "decision": "pass", "reasons": [], "wrong_fields": ["buyer_gstin"]}
+{"id": "syn_0_00690", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00731", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00743", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00756", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00774", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00777", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00778", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00782", "decision": "hold", "reasons": ["Could not read the invoice date"], "wrong_fields": ["invoice_date"]}
+{"id": "syn_0_00791", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00796", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00812", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00824", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00826", "decision": "hold", "reasons": ["Not sure of the invoice number, it looks like 1203"], "wrong_fields": ["buyer_gstin"]}
+{"id": "syn_0_00827", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00829", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00832", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00863", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00866", "decision": "hold", "reasons": ["Text for a person to look at (unusual note below the totals): goodedesriedand lllaenct", "The supplier GSTIN 08LJQFY0988U4ZS fails its check character or format"], "wrong_fields": ["invoice_number", "supplier_gstin"]}
+{"id": "syn_0_00867", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00877", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00885", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00893", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00918", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00920", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00921", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00922", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00936", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00941", "decision": "hold", "reasons": ["Line items do not add up to the taxable value", "Tax charged is 23350.08 but the line rates give 10881573350.07", "Line tax for HSN 1512 does not match its rate"], "wrong_fields": []}
+{"id": "syn_0_00955", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_00964", "decision": "hold", "reasons": ["Could not read every line item"], "wrong_fields": []}
+{"id": "syn_0_00992", "decision": "hold", "reasons": ["Text for a person to look at (unusual note below the totals): goods/viedesnbedand thpaiclareeandco"], "wrong_fields": []}
+{"id": "syn_0_01005", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01009", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01016", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01018", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01028", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01032", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01046", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01061", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01071", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01087", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01103", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01107", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01116", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01120", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01122", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01128", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01140", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01164", "decision": "hold", "reasons": ["Line items do not add up to the taxable value", "Tax charged is 6182.58 but the line rates give 6118.77"], "wrong_fields": []}
+{"id": "syn_0_01170", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01186", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01204", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01207", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01212", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01217", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01227", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01230", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01246", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01253", "decision": "hold", "reasons": ["Taxable value and tax miss the grand total by -29.96", "Tax charged is 33.96 but the line rates give 3.96"], "wrong_fields": ["igst"]}
+{"id": "syn_0_01258", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01319", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01320", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01325", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01329", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01336", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01337", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01338", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01348", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01369", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01372", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01389", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01391", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01401", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01402", "decision": "hold", "reasons": ["CGST 17649.42 and SGST 817649.42 should be equal", "Taxable value and tax miss the grand total by -799999.70", "Could not read every line item"], "wrong_fields": ["sgst"]}
+{"id": "syn_0_01406", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01410", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01411", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01419", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01425", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01442", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01458", "decision": "hold", "reasons": ["Line items do not add up to the taxable value", "Tax charged is 26647.04 but the line rates give 21248.12"], "wrong_fields": []}
+{"id": "syn_0_01464", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01483", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01488", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01503", "decision": "hold", "reasons": ["Not sure of the invoice number, it looks like 1711"], "wrong_fields": []}
+{"id": "syn_0_01526", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01529", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01530", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01531", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01552", "decision": "hold", "reasons": ["The supplier GSTIN 32WTECE4149P2Z0 fails its check character or format"], "wrong_fields": ["supplier_gstin"]}
+{"id": "syn_0_01558", "decision": "hold", "reasons": ["Could not read the invoice number", "The buyer GSTIN 09CJHEV2987I2ZV fails its check character or format"], "wrong_fields": ["invoice_number", "buyer_gstin"]}
+{"id": "syn_0_01567", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01581", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01585", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01602", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01611", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01618", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01624", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01625", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01626", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01634", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01673", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01689", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01708", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01711", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01718", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01719", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01734", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01748", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01759", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01766", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01783", "decision": "hold", "reasons": ["Taxable value and tax miss the grand total by -900000.35", "Line items do not add up to the taxable value"], "wrong_fields": ["taxable_value"]}
+{"id": "syn_0_01786", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01801", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01805", "decision": "hold", "reasons": ["The supplier GSTIN 19URECD3853N9ZE fails its check character or format", "The buyer GSTIN 19FWLFV2764R2Z2 fails its check character or format"], "wrong_fields": ["supplier_gstin", "buyer_gstin"]}
+{"id": "syn_0_01806", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01808", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01830", "decision": "hold", "reasons": ["Not sure of the invoice number, it looks like GST-3298"], "wrong_fields": []}
+{"id": "syn_0_01837", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01838", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01845", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01856", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01857", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01861", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01884", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01893", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01898", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01903", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01912", "decision": "hold", "reasons": ["Not sure of the invoice number, it looks like T1-1931", "The buyer GSTIN 0FLTVCF7092I4ZE fails its check character or format", "Buyer GSTIN is from state 0F but the place of supply is 07"], "wrong_fields": ["invoice_number", "buyer_gstin"]}
+{"id": "syn_0_01914", "decision": "hold", "reasons": ["Line tax for HSN 8471 does not match its rate"], "wrong_fields": ["invoice_number"]}
+{"id": "syn_0_01924", "decision": "hold", "reasons": ["Line items do not add up to the taxable value", "Tax charged is 17925.93 but the line rates give 9969.93"], "wrong_fields": []}
+{"id": "syn_0_01948", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01952", "decision": "hold", "reasons": ["Taxable value and tax miss the grand total by -99999.69"], "wrong_fields": ["grand_total"]}
+{"id": "syn_0_01953", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01954", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01961", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01963", "decision": "pass", "reasons": [], "wrong_fields": []}
+{"id": "syn_0_01985", "decision": "pass", "reasons": [], "wrong_fields": []}

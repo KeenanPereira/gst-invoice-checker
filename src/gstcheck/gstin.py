@@ -17,7 +17,6 @@ PATTERN = re.compile(r"[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z][1-9A-Z]Z[0-9A-Z]")
 SHAPE = "00AAAAA0000A?Z?"
 TO_DIGIT = {"O": "0", "Q": "0", "D": "0", "I": "1", "L": "1", "Z": "2", "S": "5", "B": "8", "G": "6", "T": "7", "A": "4"}
 TO_LETTER = {"0": "O", "1": "I", "2": "Z", "5": "S", "8": "B", "6": "G", "7": "T", "4": "A"}
-SAME_GLYPH = {"0": "O", "O": "0", "1": "I", "I": "1"}
 
 
 def check_character(first14: str) -> str:
@@ -36,8 +35,9 @@ def is_valid(gstin: str) -> bool:
 def tidy(raw: str) -> str:
     """Fix only what the format itself settles: a letter where a digit must be, and the reverse.
 
-    Where both are allowed (positions 13 and 15), 0/O and 1/I look the same in print, so the check
-    character decides. Nothing else is changed: a wrong GSTIN must stay wrong and be caught.
+    Positions 13 and 15 may hold either, so 1/I or 0/O mix-ups there are left alone and the invoice is
+    held. Letting the check character choose looked clever, but it turned 2 of 164 planted wrong GSTINs
+    into valid ones.
     """
     text = re.sub(r"[^0-9A-Z]", "", raw.upper())
     if len(text) != 15:
@@ -51,9 +51,4 @@ def tidy(raw: str) -> str:
         elif kind == "Z" and ch in "27":
             ch = "Z"
         out += ch
-    if is_valid(out):
-        return out
-    options = {a + "Z" + b for a in {out[12], SAME_GLYPH.get(out[12], out[12])}
-               for b in {out[14], SAME_GLYPH.get(out[14], out[14])}} if out[13] == "Z" else set()
-    good = [out[:12] + o for o in options if is_valid(out[:12] + o)]
-    return good[0] if len(good) == 1 else out
+    return out

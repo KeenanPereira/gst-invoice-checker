@@ -7,7 +7,12 @@ name = "gst-invoice-checker"
 version = "1.0.0"
 description = "Reads Indian GST invoices, checks the tax and passes or holds each one"
 requires-python = ">=3.11"
-dependencies = ["rapidocr-openvino==1.4.4", "openvino>=2025.0", "rapidfuzz>=3.9", "numpy"]
+# rapidocr-openvino is installed on its own (see README): it declares openvino<=2024.0 but works with newer
+# releases, which is what the results were measured on. These are the other packages it needs.
+dependencies = [
+    "openvino>=2025.0", "opencv-python", "numpy", "rapidfuzz>=3.9",
+    "pyclipper", "shapely", "pyyaml", "pillow", "tqdm", "six",
+]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]

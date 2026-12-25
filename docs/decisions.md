@@ -14,7 +14,7 @@ What I chose, what I turned down, and why. Written to be explained out loud.
 - **Pass only if every check could be made and passed.** Anything unread is a reason to hold, not something to skip.
 - **Never repair a GSTIN using its check character.** I tried it for look-alikes (0 and O, 1 and I). It fixed a few misreads, but turned 2 of 164 planted wrong numbers into valid ones. A checker that can hide a wrong GSTIN is worse than one that holds a few more invoices, so I removed it. The code only fixes what the format settles, such as a letter O where only a digit can be.
 - **A lost minus sign is not an error.** OCR often drops the minus from a round-off of -0.32. The real rule is that the total is rounded to the nearest rupee, so the size is checked and the sign is not.
-- **Rates depend on the date.** 12% and 28% went for most goods on 22 Sep 2025. A few goods, such as tobacco, moved later. Those would be held for a person.
+- **Rates depend on the date.** 12% and 28% went for most goods on 22 Sep 2025. A few goods, such as tobacco, were left on the old rates for longer. Those would be held for a person.
 
 ## Stopping hidden instructions
 

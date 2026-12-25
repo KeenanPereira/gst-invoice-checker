@@ -18,6 +18,7 @@ jobs:
           cache: pip
           cache-dependency-path: pyproject.toml
       - run: pip install -e ".[dev]"
+      - run: pip install --no-deps rapidocr-openvino==1.4.4
       - run: pytest -v
       - name: Score all test invoices again from the saved OCR text
         run: |

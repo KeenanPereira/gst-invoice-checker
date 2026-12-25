@@ -100,6 +100,7 @@ Needs Python 3.11 or newer.
 python -m venv .venv
 .venv/Scripts/activate            # Windows. On Linux or macOS: source .venv/bin/activate
 pip install -e ".[dev]"
+pip install --no-deps rapidocr-openvino==1.4.4   # on its own: it asks for an older OpenVINO than it needs
 
 python -m gstcheck run data/sample/inbox --out out    # five sample invoices, one of them attacked
 python -m gstcheck run inbox --out out --watch        # keep watching a folder
@@ -138,7 +139,7 @@ Why it is built this way: [docs/decisions.md](docs/decisions.md).
 ## Sources and licences
 
 - Invoices: [Divya52/indian-gst-invoices](https://huggingface.co/datasets/Divya52/indian-gst-invoices), CC BY 4.0. Five images, the labels and the OCR text of the validation, test and attack sets are included here.
-- Rate change: [56th GST Council meeting](https://gstcouncil.gov.in/), September 2025.
+- Rate change: [56th GST Council meeting](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555), press release of September 2025.
 - Libraries: RapidOCR and OpenVINO (Apache 2.0), OpenCV (Apache 2.0), RapidFuzz (MIT), NumPy (BSD).
 <!-- MODEL -->
 

@@ -27,6 +27,8 @@ What I chose, what I turned down, and why. Written to be explained out loud.
 ## The LLM
 
 - **It only suggests.** For a held invoice it may propose a value for an unread field, marked as not checked. It never releases an invoice.
+- **I kept it off by default because of what I measured.** Its suggestions were right for 1 of 6 unread fields. When OCR has lost the text, a small LLM guesses.
+- **I tested obedience with a control.** Each attacked page was read twice, with and without the note. Without that, a plain mistake would have counted as obeying: one page came out as "inter-state" either way.
 - **It sees a few lines, not the page,** and nothing at all if the guard found something.
 
 ## Measuring
